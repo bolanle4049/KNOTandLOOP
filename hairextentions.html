@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="hairextension.css">
+    <link rel="stylesheet" href="global-styles.css">
+    <!-- <link rel="stylesheet" href="your-page-specific.css"> -->
+    <link rel="shortcut icon" href="image/favicon.ico.png" type="image/x-icon">
+    <link rel="stylesheet" href="cssfiles/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <title>Hair Extensions | Knot & Loop</title>
+</head>
+<body>
+     <header class="header">
+        <nav id="navbar" class="container_nav">
+                <div class="knot">
+                    <div class="logo" id="">
+                        <img src="image/favicon.ico.png" alt="">
+                        <a class="navbar-brand" href="KNOTandLOOP.html" id="logo">KNOT & LOOP</a>
+                    </div>
+                </div>
+                <ul class="navbarcont">
+                        <li class="nav-item">
+                            <a class="nav-link" href="home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="hairextentions.html">HAIR EXTENSIONS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Accessories.html">ACCESSORIES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tutorial.html">TUTORIALS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">ABOUT US</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">CONTACT US</a>
+                        </li>
+                </ul>
+
+        </nav>
+    </header>
+<section class="explore-style">
+  <img src="image/freepik__wide-horizontal-hero-banner-of-a-black-woman-flipp__40302.png" class="hero-img"  alt="Hero Image 2">
+  <img src="image/freepik__ultra-realistic-wide-horizontal-photo-of-a-confide__55825.png" class="hero-img" alt="Hero Image 2">
+  <img src="image/freepik__two-black-women-left-of-frame-wearing-detachable-p__40304.png" class="hero-img" alt="Hero Image 3">
+  <img src="image/freepik__wide-horizontal-banner-of-black-woman-with-long-br__55824.png" class="hero-img" alt="Hero Image 4">
+  <div class="explore-style-content">
+    <h1>Explore by Style</h1>
+    <p>Not sure which style suits you?</p>    
+    <div class="cta-buttons">
+        <a href="Tutorial.html">Watch Tutorials</a>
+    </div>
+  </div>
+  <div class="hero-dots">
+        <span class="hero-dot active" data-index="0"></span>
+        <span class="hero-dot" data-index="1"></span>
+        <span class="hero-dot" data-index="2"></span>
+        <span class="hero-dot" data-index="3"></span>
+  </div>
+</section>
+
+<section class="style-collection">
+
+  <!-- 1. ZARA EDIT -->
+  <div class="collection-row">
+    <div class="collection-info">
+      <h2>The ZARA Edit</h2>
+      <p>Sleek, structured braids for effortless elegance.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- ZARA Product 1 -->
+      <div class="product-card">
+        <img src="images/zara-black.jpg" alt="ZARA Braided Ponytail Black">
+        <div class="product-info">
+          <h4>ZARA Braided Ponytail</h4>
+          <p class="product-color">Jet Black</p>
+          <p class="product-length">24 inches</p>
+          <p class="product-price">₦15,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 1,
+          name: 'ZARA Braided Ponytail - Jet Black',
+          price: 15000,
+          image: 'images/zara-black.jpg',
+          color: 'Jet Black',
+          length: '24 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- ZARA Product 2 -->
+      <div class="product-card">
+        <img src="images/zara-brown.jpg" alt="ZARA Braided Ponytail Brown">
+        <div class="product-info">
+          <h4>ZARA Braided Ponytail</h4>
+          <p class="product-color">Chocolate Brown</p>
+          <p class="product-length">24 inches</p>
+          <p class="product-price">₦15,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 2,
+          name: 'ZARA Braided Ponytail - Chocolate Brown',
+          price: 15000,
+          image: 'images/zara-brown.jpg',
+          color: 'Chocolate Brown',
+          length: '24 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- ZARA Product 3 -->
+      <div class="product-card">
+        <img src="images/zara-honey.jpg" alt="ZARA Braided Ponytail Honey">
+        <div class="product-info">
+          <h4>ZARA Braided Ponytail</h4>
+          <p class="product-color">Honey Blonde</p>
+          <p class="product-length">24 inches</p>
+          <p class="product-price">₦15,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 3,
+          name: 'ZARA Braided Ponytail - Honey Blonde',
+          price: 15000,
+          image: 'images/zara-honey.jpg',
+          color: 'Honey Blonde',
+          length: '24 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- 2. AMARA COLLECTION -->
+  <div class="collection-row">
+    <div class="collection-info">
+      <h2>The AMARA Collection</h2>
+      <p>Soft, free-flowing braids with a touch of bohemian charm.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- AMARA Product 1 -->
+      <div class="product-card">
+        <img src="images/amara-black.jpg" alt="AMARA Boho Ponytail Black">
+        <div class="product-info">
+          <h4>AMARA Boho Ponytail</h4>
+          <p class="product-color">Jet Black</p>
+          <p class="product-length">26 inches</p>
+          <p class="product-price">₦16,500</p>
+        </div>
+        <button onclick="addToCart({
+          id: 4,
+          name: 'AMARA Boho Ponytail - Jet Black',
+          price: 16500,
+          image: 'images/amara-black.jpg',
+          color: 'Jet Black',
+          length: '26 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- AMARA Product 2 -->
+      <div class="product-card">
+        <img src="images/amara-brown.jpg" alt="AMARA Boho Ponytail Brown">
+        <div class="product-info">
+          <h4>AMARA Boho Ponytail</h4>
+          <p class="product-color">Warm Brown</p>
+          <p class="product-length">26 inches</p>
+          <p class="product-price">₦16,500</p>
+        </div>
+        <button onclick="addToCart({
+          id: 5,
+          name: 'AMARA Boho Ponytail - Warm Brown',
+          price: 16500,
+          image: 'images/amara-brown.jpg',
+          color: 'Warm Brown',
+          length: '26 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- AMARA Product 3 -->
+      <div class="product-card">
+        <img src="images/amara-burgundy.jpg" alt="AMARA Boho Ponytail Burgundy">
+        <div class="product-info">
+          <h4>AMARA Boho Ponytail</h4>
+          <p class="product-color">Burgundy</p>
+          <p class="product-length">26 inches</p>
+          <p class="product-price">₦16,500</p>
+        </div>
+        <button onclick="addToCart({
+          id: 6,
+          name: 'AMARA Boho Ponytail - Burgundy',
+          price: 16500,
+          image: 'images/amara-burgundy.jpg',
+          color: 'Burgundy',
+          length: '26 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- 3. LUNA PONYTAIL -->
+  <div class="collection-row">
+    <div class="collection-info">
+      <h2>The LUNA Ponytail</h2>
+      <p>Timeless ponytails designed for everyday confidence.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- LUNA Product 1 -->
+      <div class="product-card">
+        <img src="images/luna-black.jpg" alt="LUNA Classic Ponytail Black">
+        <div class="product-info">
+          <h4>LUNA Classic Ponytail</h4>
+          <p class="product-color">Jet Black</p>
+          <p class="product-length">22 inches</p>
+          <p class="product-price">₦12,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 7,
+          name: 'LUNA Classic Ponytail - Jet Black',
+          price: 12000,
+          image: 'images/luna-black.jpg',
+          color: 'Jet Black',
+          length: '22 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- LUNA Product 2 -->
+      <div class="product-card">
+        <img src="images/luna-brown.jpg" alt="LUNA Classic Ponytail Brown">
+        <div class="product-info">
+          <h4>LUNA Classic Ponytail</h4>
+          <p class="product-color">Dark Brown</p>
+          <p class="product-length">22 inches</p>
+          <p class="product-price">₦12,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 8,
+          name: 'LUNA Classic Ponytail - Dark Brown',
+          price: 12000,
+          image: 'images/luna-brown.jpg',
+          color: 'Dark Brown',
+          length: '22 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- LUNA Product 3 -->
+      <div class="product-card">
+        <img src="images/luna-blonde.jpg" alt="LUNA Classic Ponytail Blonde">
+        <div class="product-info">
+          <h4>LUNA Classic Ponytail</h4>
+          <p class="product-color">Golden Blonde</p>
+          <p class="product-length">22 inches</p>
+          <p class="product-price">₦12,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 9,
+          name: 'LUNA Classic Ponytail - Golden Blonde',
+          price: 12000,
+          image: 'images/luna-blonde.jpg',
+          color: 'Golden Blonde',
+          length: '22 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- 4. ELISE CURLS -->
+  <div class="collection-row">
+    <div class="collection-info">
+      <h2>The ELISE Curls</h2>
+      <p>Romantic curls with volume, movement, and grace.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- ELISE Product 1 -->
+      <div class="product-card">
+        <img src="images/elise-black.jpg" alt="ELISE French Curls Black">
+        <div class="product-info">
+          <h4>ELISE French Curls</h4>
+          <p class="product-color">Jet Black</p>
+          <p class="product-length">20 inches</p>
+          <p class="product-price">₦18,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 10,
+          name: 'ELISE French Curls - Jet Black',
+          price: 18000,
+          image: 'images/elise-black.jpg',
+          color: 'Jet Black',
+          length: '20 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- ELISE Product 2 -->
+      <div class="product-card">
+        <img src="images/elise-brown.jpg" alt="ELISE French Curls Brown">
+        <div class="product-info">
+          <h4>ELISE French Curls</h4>
+          <p class="product-color">Caramel Brown</p>
+          <p class="product-length">20 inches</p>
+          <p class="product-price">₦18,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 11,
+          name: 'ELISE French Curls - Caramel Brown',
+          price: 18000,
+          image: 'images/elise-brown.jpg',
+          color: 'Caramel Brown',
+          length: '20 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+
+      <!-- ELISE Product 3 -->
+      <div class="product-card">
+        <img src="images/elise-auburn.jpg" alt="ELISE French Curls Auburn">
+        <div class="product-info">
+          <h4>ELISE French Curls</h4>
+          <p class="product-color">Auburn Red</p>
+          <p class="product-length">20 inches</p>
+          <p class="product-price">₦18,000</p>
+        </div>
+        <button onclick="addToCart({
+          id: 12,
+          name: 'ELISE French Curls - Auburn Red',
+          price: 18000,
+          image: 'images/elise-auburn.jpg',
+          color: 'Auburn Red',
+          length: '20 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- 5. NOIR FRINGE -->
+  <div class="collection-row">
+    <div class="collection-info">
+      <h2>The NOIR Fringe</h2>
+      <p>Small details. Major transformation.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- NOIR Product -->
+      <div class="product-card">
+        <img src="images/noir-bangs.jpg" alt="NOIR Clip-in Bangs">
+        <div class="product-info">
+          <h4>NOIR Clip-in Bangs</h4>
+          <p class="product-color">Jet Black</p>
+          <p class="product-length">6 inches</p>
+          <p class="product-price">₦8,500</p>
+        </div>
+        <button onclick="addToCart({
+          id: 13,
+          name: 'NOIR Clip-in Bangs - Jet Black',
+          price: 8500,
+          image: 'images/noir-bangs.jpg',
+          color: 'Jet Black',
+          length: '6 inches'
+        })">Add to Cart</button>
+        <a href="cart.html" class="view-cart-link">View Cart 🛒</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-column about">
+      <h3>Knot & Loop</h3>
+      <p>Crafting premium, easy-to-style hair extensions and accessories for effortless elegance every day.</p>
+    </div>
+
+    <!-- Shop Links -->
+    <div class="footer-column shop">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="hairextentions.html">Braided Ponytails</a></li>
+        <li><a href="hairextentions.html">Boho Ponytails</a></li>
+        <li><a href="hairextentions.html">French Curls</a></li>
+        <li><a href="hairextentions.html">Bangs Clip-ins</a></li>
+        <li><a href="hairextentions.html">Wigs & Accessories</a></li>
+      </ul>
+    </div>
+
+    <!-- Tutorials & Guides -->
+    <div class="footer-column tutorials">
+      <h4>Tutorials & Guides</h4>
+      <ul>
+        <li><a href="Tutorial.html">Style Tutorials</a></li>
+        <li><a href="Accessories.html">Hair Care Tips</a></li>
+        <li><a href="contact.html">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Connect / Newsletter -->
+    <div class="footer-column connect">
+      <h4>Connect</h4>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/knotandloop_ng?igsh=Nzlpenc2NWdzMWF1"><img src="icons/instagram.svg" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/@knot_and_loop?_r=1&_t=ZS-93rNi85U0sU"><img src="icons/tiktok.svg" alt="TikTok"></a>
+        <a href="https://www.instagram.com/yourpage"><img src="icons/youtube.svg" alt="YouTube"></a>
+        <a href="https://pin.it/6Iu2ugBSF"><img src="icons/pinterest.svg" alt="Pinterest"></a>
+      </div>
+      <form class="newsletter" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="email">Stay updated on new products & tutorials</label>
+        <div class="newsletter-input">
+          <input type="email" name="email" id="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Bottom row -->
+  <div class="footer-bottom">
+    <p>© 2026 Knot & Loop. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms-and-conditions.html">Terms & Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const images = document.querySelectorAll(".hero-img");
+const dots = document.querySelectorAll(".hero-dot");
+let current = 0;
+let interval;
+
+function showSlide(index) {
+  images.forEach((img, i) => {
+    img.classList.remove("active");
+    dots[i].classList.remove("active");
+  });
+
+  images[index].classList.add("active");
+  dots[index].classList.add("active");
+  current = index;
+}
+
+function nextSlide() {
+  let next = (current + 1) % images.length;
+  showSlide(next);
+}
+
+dots.forEach(dot => {
+  dot.addEventListener("click", () => {
+    let index = dot.getAttribute("data-index");
+    showSlide(index);
+  });
+});
+
+/* Auto play */
+interval = setInterval(nextSlide, 5000);
+
+/* Start first slide */
+showSlide(0);
+</script>
+
+</body>
+</html>
